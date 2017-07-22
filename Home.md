@@ -3,8 +3,8 @@ In order to easily secure your RESTful APIs with PowerAuth, you can use our easy
 **Integration Tutorials**
 
 - [[Introduction|Introduction]]
-- [[Mobile Banking API (Spring)|Mobile-Banking-API-for-Spring]]
-- [[Mobile Banking API (JAX-RS)|Mobile-Banking-API-for-JavaEE]]
+- [[RESTful API (Spring)|RESTful-API-for-Spring]]
+- [[RESTful API (JAX-RS)|RESTful-API-for-JavaEE]]
 
 **Deployment Tutorials**
 
