@@ -238,7 +238,7 @@ public class AuthenticationController {
     public @ResponseBody PowerAuthAPIResponse<String> login(PowerAuthApiAuthentication apiAuthentication) {
 
         String userId = apiAuthentication.getUserId(); // use userId if needed ...
-        SecurityContextHolder.getContext().setAuthentication((Authentiction) apiAuthentication);
+        SecurityContextHolder.getContext().setAuthentication((Authentication) apiAuthentication);
         return new PowerAuthAPIResponse<String>("OK", "User " + userId);
 
     }
