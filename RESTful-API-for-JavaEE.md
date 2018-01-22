@@ -153,7 +153,7 @@ In order to validate request signatures, you need to:
 
 - inject a `HttpServletRequest` instance using the `@Context` annotation
 - inject a `PowerAuthAuthenticationProvider` instance
-- add `@HeaderParam(value = PowerAuthHttpHeader.HEADER_NAME) String authHeader` in resource methods
+- add `@HeaderParam(value = PowerAuthSignatureHttpHeader.HEADER_NAME) String authHeader` in resource methods
 
 Then, you can process the header and request using the authentication provider.
 
@@ -176,7 +176,7 @@ public class AuthenticationController {
     @Produces(MediaType.APPLICATION_JSON)
     public PowerAuthApiResponse<String> login(
             String body,
-            @HeaderParam(value = PowerAuthHttpHeader.HEADER_NAME) String authHeader
+            @HeaderParam(value = PowerAuthSignatureHttpHeader.HEADER_NAME) String authHeader
     ) throws PowerAuthAuthenticationException {
 
         // ##EXAMPLE: Here, we could store the authentication in the session like this:
@@ -218,7 +218,7 @@ public class AuthenticationController {
     @Path("widget/balance")
     @Consumes("*/*")
     @Produces(MediaType.APPLICATION_JSON)
-    public PowerAuthApiResponse<String> getBalance(@HeaderParam(value = PowerAuthHttpHeader.HEADER_NAME) String authHeader) throws PowerAuthAuthenticationException {
+    public PowerAuthApiResponse<String> getBalance(@HeaderParam(value = PowerAuthTokenHttpHeader.HEADER_NAME) String authHeader) throws PowerAuthAuthenticationException {
         PowerAuthApiAuthentication auth = authenticationProvider.validateToken(tokenHeader);
         if (apiAuthentication == null) {
             throw new PowerAuthAuthenticationException();
