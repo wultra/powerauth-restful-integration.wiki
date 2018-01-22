@@ -211,6 +211,9 @@ public class AuthenticationController {
     @Inject
     private PowerAuthAuthenticationProvider authenticationProvider;
 
+    @Inject
+    private CustomService service;
+
     @POST
     @Path("widget/balance")
     @Consumes("*/*")
