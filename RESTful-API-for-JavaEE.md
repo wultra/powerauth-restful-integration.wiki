@@ -174,10 +174,7 @@ public class AuthenticationController {
     @Path("validate")
     @Consumes("*/*")
     @Produces(MediaType.APPLICATION_JSON)
-    public PowerAuthApiResponse<String> login(
-            String body,
-            @HeaderParam(value = PowerAuthSignatureHttpHeader.HEADER_NAME) String authHeader
-    ) throws PowerAuthAuthenticationException {
+    public PowerAuthApiResponse<String> login(String body, @HeaderParam(value = PowerAuthSignatureHttpHeader.HEADER_NAME) String authHeader) throws PowerAuthAuthenticationException {
 
         // ##EXAMPLE: Here, we could store the authentication in the session like this:
         // ##EXAMPLE: SecurityContextHolder.getContext().setAuthentication(apiAuthentication);
