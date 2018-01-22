@@ -218,7 +218,7 @@ public class AuthenticationController {
     @Path("widget/balance")
     @Consumes("*/*")
     @Produces(MediaType.APPLICATION_JSON)
-    public PowerAuthApiResponse<String> getBalance(@HeaderParam(value = PowerAuthTokenHttpHeader.HEADER_NAME) String authHeader) throws PowerAuthAuthenticationException {
+    public PowerAuthApiResponse<String> getBalance(@HeaderParam(value = PowerAuthTokenHttpHeader.HEADER_NAME) String tokenHeader) throws PowerAuthAuthenticationException {
         PowerAuthApiAuthentication auth = authenticationProvider.validateToken(tokenHeader);
         if (apiAuthentication == null) {
             throw new PowerAuthAuthenticationException();
