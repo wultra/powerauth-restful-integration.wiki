@@ -200,6 +200,38 @@ public class AuthenticationController {
 }
 ```
 
+### Use Token Based Authentication
+
+This sample resource implementation illustrates how to use simple token based authentication. In case the authentication is not successful, the `PowerAuthApiAuthentication` object is null.
+
+Please note that token based authentication should be used only for endpoints with lower sensitivity, such as simplified account information for widgets or smart watch, that are also not prone to replay attack.
+
+```java
+@Path("secure/account")
+@Produces(MediaType.APPLICATION_JSON)
+public class AuthenticationController {
+
+    @Inject
+    private PowerAuthAuthenticationProvider authenticationProvider;
+
+    @POST
+    @Path("widget/balance")
+    @Consumes("*/*")
+    @Produces(MediaType.APPLICATION_JSON)
+    public PowerAuthApiResponse<String> getBalance(@HeaderParam(value = PowerAuthHttpHeader.HEADER_NAME) String authHeader) throws PowerAuthAuthenticationException {
+        PowerAuthApiAuthentication auth = authenticationProvider.validateToken(tokenHeader);
+        if (apiAuthentication == null) {
+            throw new PowerAuthAuthenticationException();
+        } else {
+            String userId = apiAuthentication.getUserId();
+            String balance = service.getBalanceForUser(userId);
+            return new PowerAuthAPIResponse<String>("OK", balance);
+        }
+    }
+
+}
+```
+
 ## Use End-To-End Encryption
 
 You can use end-to-end encryption to add an additional encryption layer on top of the basic HTTPS encryption to protect the request body contents better.
