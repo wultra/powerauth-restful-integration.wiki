@@ -258,7 +258,7 @@ public class AuthenticationController {
 
     @RequestMapping(value = "login", method = RequestMethod.POST)
     public @ResponseBody PowerAuthAPIResponse<String> login(
-    @RequestHeader(value = "X-PowerAuth-Authorization", required = true) String signatureHeader,
+    @RequestHeader(value = PowerAuthSignatureHttpHeader.HEADER_NAME, required = true) String signatureHeader,
     HttpServletRequest servletRequest) throws Exception {
 
         PowerAuthApiAuthentication apiAuthentication = authenticationProvider.validateRequestSignature(
