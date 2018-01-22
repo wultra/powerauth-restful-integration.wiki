@@ -224,7 +224,7 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
 
 ### Verify signatures
 
-This sample `@Controller` implementation illustrates how to use `@PowerAuth` annotation to verify that the request signature matches what is expected - in this case, to establish an authenticated session. In case the authentication is not successful, the `PowerAuthAuthenticationException` is automatically raised that is handled alongside other application exceptions, for example via `@ControllerAdvice`.
+This sample `@Controller` implementation illustrates how to use `@PowerAuth` annotation to verify that the request signature matches what is expected - in this case, to establish an authenticated session. In case the authentication is not successful, the `PowerAuthApiAuthenticationException` is object is `null`. You may check for the `null` value and raise `PowerAuthAuthenticationException` that is handled alongside other application exceptions via default `@ControllerAdvice`.
 
 _Note: Controllers that establish a session must not be on a context that is protected by Spring Security (for example "/secured/", in our example), otherwise context could never be reached and session will never be established._
 
@@ -275,6 +275,35 @@ public class AuthenticationController {
             throw new PowerAuthAuthenticationException("USER_NOT_AUTHENTICATED");
         }
 
+    }
+
+}
+```
+
+### Use Token Based Authentication
+
+This sample `@Controller` implementation illustrates how to use `@PowerAuthToken` annotation to verify simple token based authentication headers. In case the authentication is not successful, the `PowerAuthApiAuthentication` object is null.
+
+Please note that token based authentication should be used only for endpoints with lower sensitivity, such as simplified account information for widgets or smart watch, that are also not prone to replay attack.
+
+```java
+@Controller
+@RequestMapping(value = "secure/account")
+public class AuthenticationController {
+
+    @Autowired
+    private CustomService service;
+
+    @RequestMapping(value = "widget/balance", method = RequestMethod.GET)
+    @PowerAuthToken
+    public @ResponseBody PowerAuthAPIResponse<String> getBalance(PowerAuthApiAuthentication apiAuthentication) throws PowerAuthAuthenticationException {
+        if (apiAuthentication == null) {
+            throw new PowerAuthAuthenticationException();
+        } else {
+            String userId = apiAuthentication.getUserId();
+            String balance = service.getBalanceForUser(userId);
+            return new PowerAuthAPIResponse<String>("OK", balance);
+        }
     }
 
 }
