@@ -1,3 +1,8 @@
+---
+layout: page
+title: Integration Libraries for Spring MVC
+---
+
 This tutorial shows the way mobile API developers who build their applications on top of Spring framework can integrate with PowerAuth Server.
 
 ## Prerequisites for the tutorial

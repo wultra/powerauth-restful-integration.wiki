@@ -1,3 +1,8 @@
+---
+layout: page
+title: Deploying PowerAuth Standard RESTful API Bootstrap
+---
+
 This chapter explains how to deploy PowerAuth Standard RESTful API.
 
 PowerAuth Standard RESTful API is a Java EE application (packaged as an executable WAR file) responsible for exposing the [RESTful API according to the specification](https://github.com/lime-company/lime-security-powerauth/wiki/Standard-RESTful-API). It exposes services for end-user applications (PowerAuth Clients), such as the mobile banking app or mobile token app.

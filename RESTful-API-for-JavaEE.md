@@ -1,3 +1,8 @@
+---
+layout: page
+title: Integration Libraries for Java EE (JAX-RS)
+---
+
 This tutorial shows the way mobile API developers who build their applications with JAX-RS integrate with PowerAuth Server.
 
 ## Prerequisites for the tutorial
