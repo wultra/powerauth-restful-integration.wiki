@@ -7,5 +7,5 @@ Mobile banking applications usually connect to a RESTful APIs with some end-poin
 
 In order to integrate PowerAuth Server with your RESTful API, follow one of these tutorials:
 
-- [[Integration with RESTful API (Spring)|RESTful-API-for-Spring]]
-- [[Integration with RESTful API (JAX-RS)|RESTful-API-for-JavaEE]]
+- [Integration with RESTful API (Spring)](./RESTful-API-for-Spring)
+- [Integration with RESTful API (JAX-RS)](./RESTful-API-for-JavaEE)

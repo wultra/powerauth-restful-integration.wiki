@@ -7,10 +7,10 @@ In order to easily secure your RESTful APIs with PowerAuth, you can use our easy
 
 **Integration Tutorials**
 
-- [[Introduction|Introduction]]
-- [[Build Secure RESTful API (Spring)|RESTful-API-for-Spring]]
-- [[Build Secure RESTful API (JAX-RS)|RESTful-API-for-JavaEE]]
+- [Introduction](./Introduction)
+- [Build Secure RESTful API (Spring)](./RESTful-API-for-Spring)
+- [Build Secure RESTful API (JAX-RS)](./RESTful-API-for-JavaEE)
 
 **Deployment Tutorials**
 
-- [[Deploy PowerAuth REST API Standalone Application|Deploying-PowerAuth-Standard-RESTful-API]]
+- [Deploy PowerAuth REST API Standalone Application](./Deploying-PowerAuth-Standard-RESTful-API)

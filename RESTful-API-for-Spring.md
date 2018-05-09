@@ -318,7 +318,7 @@ public class AuthenticationController {
 
 You can use end-to-end encryption to add an additional encryption layer on top of the basic HTTPS encryption to protect the request body contents better.
 
-End-to-end encryption provided by PowerAuth uses `POST` method for all data transport and it requires predefined request / response structure. See [[specialized chapter on end-to-end encryption|End-To-End-Encryption]] to learn more about how end-to-end encryption works under the hood.
+End-to-end encryption provided by PowerAuth uses `POST` method for all data transport and it requires predefined request / response structure. See a specialized chapter on [End-to-End Encryption](./End-To-End-Encryption) to learn more about how end-to-end encryption works under the hood.
 
 ### Non-Personalized End-To-End Encryption
 
