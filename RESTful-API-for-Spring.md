@@ -247,8 +247,7 @@ public class AuthenticationController {
             String userId = auth.getUserId();
 
             // create authenticated session
-            SecurityContextHolder.getContext()
-                .setAuthentication((Authentication) auth);
+            SecurityContextHolder.getContext().setAuthentication((Authentication) auth);
 
             // return OK response, ... or
             return new MyApiResponse(Status.OK, userId);
