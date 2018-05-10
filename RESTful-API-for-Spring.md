@@ -241,13 +241,14 @@ public class AuthenticationController {
     @RequestMapping(value = "login", method = RequestMethod.POST)
     @PowerAuth(resourceId = "/session/login")
     @ResponseBody
-    public MyApiResponse login(PowerAuthApiAuthentication apiAuthentication) {
-        if (apiAuthentication != null) {
+    public MyApiResponse login(PowerAuthApiAuthentication auth) {
+        if (auth != null) {
             // use userId if needed ...
-            String userId = apiAuthentication.getUserId();
+            String userId = auth.getUserId();
 
             // create authenticated session
-            SecurityContextHolder.getContext().setAuthentication((Authentication) apiAuthentication);
+            SecurityContextHolder.getContext()
+                .setAuthentication((Authentication) auth);
 
             // return OK response, ... or
             return new MyApiResponse(Status.OK, userId);
