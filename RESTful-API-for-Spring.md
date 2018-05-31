@@ -146,7 +146,7 @@ public class WebApplicationConfig extends WebMvcConfigurerAdapter {
 
     @Bean
     public FilterRegistrationBean powerAuthFilterRegistration () {
-        FilterRegistrationBean registrationBean = new FilterRegistrationBean();
+        FilterRegistrationBean<PowerAuthRequestFilter> registrationBean = new FilterRegistrationBean<>();
         registrationBean.setFilter(new PowerAuthRequestFilter());
         registrationBean.setMatchAfter(true);
         return registrationBean;
