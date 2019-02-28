@@ -1,5 +1,5 @@
 ***
-**PowerAuth RESTful Integration documentation has been moved to: https://developers.wultra.com/docs/latest/powerauth-restful-integration/I**
+**PowerAuth RESTful Integration documentation has been moved to: https://developers.wultra.com/docs/latest/powerauth-restful-integration/**
 
 **Please use the new developer portal to access documentation.**
 ***
