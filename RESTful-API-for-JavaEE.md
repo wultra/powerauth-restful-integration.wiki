@@ -1,7 +1,8 @@
----
-layout: page
-title: Integration Libraries for Java EE (JAX-RS)
----
+***
+**PowerAuth RESTful Integration documentation has been moved to: https://developers.wultra.com/docs/latest/powerauth-restful-integration/RESTful-API-for-JavaEE**
+
+**Please use the new developer portal to access documentation.**
+***
 
 This tutorial shows the way mobile API developers who build their applications with JAX-RS integrate with PowerAuth Server.
 

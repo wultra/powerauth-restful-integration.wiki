@@ -1,7 +1,8 @@
----
-layout: page
-title: Deploying PowerAuth Standard RESTful API Bootstrap
----
+***
+**PowerAuth RESTful Integration documentation has been moved to: https://developers.wultra.com/docs/latest/powerauth-restful-integration/Deploying-PowerAuth-Standard-RESTful-API**
+
+**Please use the new developer portal to access documentation.**
+***
 
 This chapter explains how to deploy PowerAuth Standard RESTful API.
 

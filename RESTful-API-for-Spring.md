@@ -1,7 +1,8 @@
----
-layout: page
-title: Integration Libraries for Spring MVC
----
+***
+**PowerAuth RESTful Integration documentation has been moved to: https://developers.wultra.com/docs/latest/powerauth-restful-integration/RESTful-API-for-Spring**
+
+**Please use the new developer portal to access documentation.**
+***
 
 This tutorial shows the way mobile API developers who build their applications on top of Spring framework can integrate with PowerAuth Server.
 
