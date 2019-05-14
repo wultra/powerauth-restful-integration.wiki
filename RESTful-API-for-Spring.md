@@ -1,5 +1,5 @@
 ***
-**PowerAuth RESTful Integration documentation has been moved to: https://developers.wultra.com/docs/current/powerauth-restful-integration/RESTful-API-for-Spring**
+**PowerAuth RESTful Integration documentation has been moved to: https://developers.wultra.com/docs/develop/powerauth-restful-integration/RESTful-API-for-Spring**
 
 **Please use the new developer portal to access documentation.**
 ***
